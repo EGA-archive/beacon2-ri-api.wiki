@@ -7,6 +7,8 @@
 
 ## Deploy the DB
 
+Go to the `deploy` folder, inside, you will find a docker-compose file with the DB configuration.
+
 ```sh
 docker-compose up -d db
 ```
