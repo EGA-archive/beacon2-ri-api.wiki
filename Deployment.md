@@ -38,7 +38,7 @@ We provide tools to generate the JSON files necessary to load the database.
 
 We can generate any amount of fake data that we want. To do that, we use multiple JSON schema utilities:
 
-- [`json-schema-faker-cli`](https://github.com/oprogramador/json-schema-faker-cli): A JSON schema fake data generator that takes the [Model](https://github.com/ga4gh-beacon/beacon-v2-Models/) and generates fake data for each of the entities.
+- [json-schema-faker-cli](https://github.com/oprogramador/json-schema-faker-cli): A JSON schema fake data generator that takes the [Model](https://github.com/ga4gh-beacon/beacon-v2-Models/) and generates fake data for each of the entities.
 - [json-dereference-cli](https://github.com/davidkelley/json-dereference-cli): A JSON schema deferencing tool to make the json schema faker generator work properly and faster.
 
 To install both of the utilities, run:
